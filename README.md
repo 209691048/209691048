@@ -8,7 +8,7 @@
 目前正在学习：
 
 - C/C++程序设计
-- Python开发
+- java开发
 - Web前后端开发
 - 人工智能应用
 
@@ -21,7 +21,8 @@
 - 软件工程实践
 - 前端开发
 - 后端开发
-
+- 游戏开发
+  
 ## 项目经历
 
 ### Flux Image Generator
@@ -45,15 +46,15 @@
 
 Programming:
 
-- Python
 - C++
-- JavaScript
+- Java
 
 Tools:
 
 - Git
 - GitHub
 - VS Code
+- intellij idea
 
 
 ## 未来规划
